@@ -1,5 +1,5 @@
 projects:
-  - name: sf-pulse-python
+  - name: sf-pulse-python-jordan-weiss
     environments:
       - name: production
         databases:
